@@ -1,0 +1,15 @@
+#!/bin/sh
+case "$1" in
+    start)
+        echo "A iniciar o Servidor SystemInfo na porta 8080..."
+        /usr/bin/systeminfo.py &
+        ;;
+    stop)
+        echo "A parar o Servidor SystemInfo..."
+        killall systeminfo.py
+        ;;
+    *)
+        echo "Uso: $0 {start|stop}"
+        exit 1
+        ;;
+esac
