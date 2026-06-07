@@ -13,3 +13,8 @@
 *.rej
 *~
 *.pyc
+trace.dat
+pid_map.txt
+trace_report.txt
+sched_profiler/sched_profiler
+rootfs_overlay/usr/bin/sched_profiler
